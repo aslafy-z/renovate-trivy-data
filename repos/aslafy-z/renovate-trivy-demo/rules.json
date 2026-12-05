@@ -1,0 +1,91 @@
+{
+  "packageRules": [
+    {
+      "description": "renovate-trivy: docker.io/valkey/valkey 9.2-alpine@cdcb7b1c7b6f -> 9.2-alpine@89a978dab433 fixes 4 critical/high CVEs",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "docker.io/valkey/valkey"
+      ],
+      "matchCurrentValue": "/^9\\.2-alpine$/",
+      "matchNewValue": "/^9\\.2-alpine$/",
+      "matchJsonata": [
+        "currentDigest = \"sha256:cdcb7b1c7b6f1c9cb9442c71ac6275e78184657448407b2c1fdde7ee8024f4fb\" and newDigest = \"sha256:89a978dab433c98ba6dfcd06cb94a8adb57ccc465306d35e4e03bd3ce5083b66\""
+      ],
+      "schedule": [
+        "at any time"
+      ],
+      "prPriority": 10,
+      "addLabels": [
+        "security"
+      ],
+      "prBodyNotes": [
+        "🛡️ **Trivy**: `docker.io/valkey/valkey` `9.2-alpine@cdcb7b1c7b6f` → `9.2-alpine@89a978dab433` fixes **0 critical** and **4 high** CVEs ([CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494), [CVE-2026-107891](https://avd.aquasec.com/nvd/cve-2026-107891), [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) and 1 more). 0 critical / 1 high remain"
+      ]
+    },
+    {
+      "description": "renovate-trivy: haproxy 3.4.7-alpine -> 3.5.0-alpine fixes 2 critical/high CVEs",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "haproxy"
+      ],
+      "matchCurrentValue": "/^3\\.4\\.7-alpine$/",
+      "matchNewValue": "/^3\\.5\\.0-alpine$/",
+      "schedule": [
+        "at any time"
+      ],
+      "prPriority": 10,
+      "addLabels": [
+        "security"
+      ],
+      "prBodyNotes": [
+        "🛡️ **Trivy**: `haproxy` `3.4.7-alpine` → `3.5.0-alpine` fixes **0 critical** and **2 high** CVEs ([CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494), [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709)). 0 critical / 1 high remain"
+      ]
+    },
+    {
+      "description": "renovate-trivy: quay.io/argoproj/argocd v3.6.1 -> v3.6.4 fixes 9 critical/high CVEs",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "quay.io/argoproj/argocd"
+      ],
+      "matchCurrentValue": "/^v3\\.6\\.1$/",
+      "matchNewValue": "/^v3\\.6\\.4$/",
+      "schedule": [
+        "at any time"
+      ],
+      "prPriority": 10,
+      "addLabels": [
+        "security"
+      ],
+      "prBodyNotes": [
+        "🛡️ **Trivy**: `quay.io/argoproj/argocd` `v3.6.1` → `v3.6.4` fixes **0 critical** and **9 high** CVEs ([CVE-2026-109518](https://avd.aquasec.com/nvd/cve-2026-109518), [CVE-2026-33818](https://avd.aquasec.com/nvd/cve-2026-33818), [CVE-2026-39821](https://avd.aquasec.com/nvd/cve-2026-39821) and 6 more). 0 critical / 7 high remain"
+      ]
+    },
+    {
+      "description": "renovate-trivy: registry.k8s.io/kueue/kueue v0.20.6 -> v0.21.0 fixes 3 critical/high CVEs",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "registry.k8s.io/kueue/kueue"
+      ],
+      "matchCurrentValue": "/^v0\\.20\\.6$/",
+      "matchNewValue": "/^v0\\.21\\.0$/",
+      "schedule": [
+        "at any time"
+      ],
+      "prPriority": 10,
+      "addLabels": [
+        "security"
+      ],
+      "prBodyNotes": [
+        "🛡️ **Trivy**: `registry.k8s.io/kueue/kueue` `v0.20.6` → `v0.21.0` fixes **0 critical** and **3 high** CVEs ([CVE-2026-116587](https://avd.aquasec.com/nvd/cve-2026-116587), [CVE-2026-78661](https://avd.aquasec.com/nvd/cve-2026-78661), [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669)). 0 critical / 0 high remain"
+      ]
+    }
+  ]
+}
